@@ -1,0 +1,23 @@
+<<<<<<< HEAD
+Traceback (most recent call last):
+  File "C:\Python\interview_ai_platform\test_run.py", line 3, in <module>
+    import backend.main
+  File "C:\Python\interview_ai_platform\backend\main.py", line 4, in <module>
+    from backend.routers import auth, test, admin
+  File "C:\Python\interview_ai_platform\backend\routers\auth.py", line 8, in <module>
+    from backend.utils.auth_utils import create_access_token
+  File "C:\Python\interview_ai_platform\backend\utils\auth_utils.py", line 1, in <module>
+    import jwt
+ModuleNotFoundError: No module named 'jwt'
+=======
+Traceback (most recent call last):
+  File "C:\Python\interview_ai_platform\test_run.py", line 3, in <module>
+    import backend.main
+  File "C:\Python\interview_ai_platform\backend\main.py", line 4, in <module>
+    from backend.routers import auth, test, admin
+  File "C:\Python\interview_ai_platform\backend\routers\auth.py", line 8, in <module>
+    from backend.utils.auth_utils import create_access_token
+  File "C:\Python\interview_ai_platform\backend\utils\auth_utils.py", line 1, in <module>
+    import jwt
+ModuleNotFoundError: No module named 'jwt'
+>>>>>>> 48b44d75d1170e1323cd01f4490a5d08c1acbb2b

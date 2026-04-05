@@ -1,0 +1,11 @@
+fastapi[all]
+uvicorn
+sqlalchemy
+python-dotenv
+alembic
+pydantic
+pydantic-settings
+google-generativeai
+openpyxl
+passlib[bcrypt]
+pyjwt
